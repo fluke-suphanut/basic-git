@@ -1,5 +1,7 @@
 # basic-git
 
+![Banner: a line of beads with a mustard branch that splits off and joins back at a red knot](docs/banner.png)
+
 A Git practice repository with commits, a branch, a merge conflict and a `.gitignore` file.
 
 Portfolio: https://suphanut.pages.dev
