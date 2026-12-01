@@ -91,7 +91,6 @@ The resolution keeps the line from `main` and the line from `develop`.
 | `.gitignore` | Ignores `.env` and `secrets`. |
 | `Day1_Note.md`, `Day1_Note.html` | Day 1 course notes in Thai: tool version checks, Git basics, remotes, branches, conflicts, `.gitignore`. |
 | `Day1_GitCheatSheetThai.md`, `Day1_GitCheatSheetThai.html` | Git command cheat sheet in Thai. |
-| `docs/` | Image assets for the repository. |
 
 ## Testing & Evaluation
 
@@ -131,6 +130,6 @@ Portfolio: https://suphanut.pages.dev
 
 ## License & Ownership
 
-This repository has no licence file, so default copyright applies.
+No licence file; all rights reserved by the author.
 
 Maintained by fluke-suphanut.
